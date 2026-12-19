@@ -1,0 +1,9 @@
+# Verified installed together on Python 3.14.8, macOS 26.5.2, Apple M5 (Phase 3).
+# Core engine
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95  # MediaPipe depends on the contrib build; do not also install opencv-python
+numpy==2.5.5
+# Demo application
+PySide6==6.12.1
+# Tests
+pytest==9.2.0

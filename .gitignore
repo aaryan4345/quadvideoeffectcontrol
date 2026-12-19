@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Model files are downloaded, not committed (see PROJECT_STATE.md for URL and SHA-256)
+models/*.task
+*.egg-info/
+build/
+dist/
+# Photos of the user's hands are kept local unless the user agrees to commit them
+tests/data/*.jpg
+# Recorded sessions (hand coordinates) stay local
+data/

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hand-tracking-engine"
+version = "0.1.0"
+description = "Reusable real-time hand tracking, 10-fingertip detection and quadrilateral selection engine."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "mediapipe>=1.4,<2",
+    "opencv-contrib-python>=5.1",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+demo = ["PySide6>=6.12"]
+dev = ["pytest>=9.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "camera: needs a real webcam; run manually with -m camera",
+]
+addopts = "-m 'not camera'"
